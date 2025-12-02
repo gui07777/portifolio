@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+body {
+    height: 100vh;
+}
+
+header {
+    background-color: rgb(0, 0, 0);
+    height: 10%;
+    display: flex;
+    align-items: center;
+}
+
+/* header h1 {
+    color: white;
+    letter-spacing: 4px;
+    margin-left: 10px;
+} */
+
+header nav {
+    height: 100%;
+    width: 98%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 60px;
+}
+
+header nav a {
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    transition: 0.3s
+}
+
+header nav a:hover {
+    padding: 5px;
+    background-color: rgb(190, 190, 187);
+    color: black;
+    border-radius: 8px;
+    letter-spacing: 2px;
+}
+
+main {
+    background-color: rgb(190, 190, 187);
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px;
+    width: 1200px;
+    gap: 80px;
+    background-color: rgb(0, 0, 0);
+    height: 80%;
+    border-radius: 20px;
+}
+
+.about img {
+    max-width: 350px;
+    border-radius: 100%;
+
+}
+
+.about p {
+    font-size: 22px;
+    color: white;
+}
+
+.about-project {
+    display: none;
+}
+
+.thanks {
+    display: none;
+}
+
+footer {
+    background-color: rgb(0, 0, 0);
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+footer p {
+    color: white;
+    font-weight: bold;
+}
+
+footer img {
+    width: 20px;
+    height: 20px;
+}
